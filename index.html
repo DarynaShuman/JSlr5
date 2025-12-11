@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>ЛР 7 — DOM та події</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 960px; margin: 20px auto; line-height: 1.5; }
+    h1, h2 { text-align: center; }
+    section { border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; }
+    label { display: block; margin: 5px 0; }
+    input[type="number"], input[type="text"] { padding: 5px; margin: 3px 0; }
+    button { margin: 5px 5px 5px 0; padding: 6px 12px; cursor: pointer; }
+    .output { margin-top: 8px; font-weight: bold; white-space: pre-wrap; }
+    #rotator img { max-width: 100%; display: block; margin: 0 auto; }
+    #rotator-nav { margin-top: 10px; text-align: center; }
+    #rotator-nav a { margin: 0 10px; cursor: pointer; text-decoration: underline; }
+    #rotator-title { margin-top: 8px; font-weight: bold; text-align: center; }
+    #rotator-desc { text-align: center; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>Лабораторна робота №7 — DOM та події</h1>
+
+  <section id="task1">
+    <h2>1. Конвертер температури</h2>
+    <label>
+      Температура за Фаренгейтом (F):
+      <input type="number" id="fahrenheitInput">
+    </label>
+    <label>
+      Температура за Цельсієм (C):
+      <input type="number" id="celsiusInput">
+    </label>
+  </section>
+
+  <section id="task2">
+    <h2>2. Перевірка таблиці множення (ввід числа)</h2>
+    <div>Рахунок: <span id="score2">0 / 0</span></div>
+    <button id="nextTask2">Наступне завдання</button>
+    <div id="question2">Натисни «Наступне завдання»</div>
+    <label>
+      Відповідь:
+      <input type="number" id="answer2">
+    </label>
+    <button id="check2">Перевірити</button>
+    <div id="result2" class="output"></div>
+  </section>
+
+  <section id="task3">
+    <h2>3. Перевірка таблиці множення (радіокнопки)</h2>
+    <div>Рахунок: <span id="score3">0 / 0</span></div>
+    <button id="nextTask3">Наступне завдання</button>
+    <div id="question3">Натисни «Наступне завдання»</div>
+    <form id="optionsForm">
+      <!-- варіанти відповідей генерує JS -->
+    </form>
+    <div id="result3" class="output"></div>
+  </section>
+
+  <section id="task4">
+    <h2>4. Ротатор зображень</h2>
+    <div id="rotator"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
